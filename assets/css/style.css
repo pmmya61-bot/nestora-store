@@ -1,0 +1,83 @@
+*{box-sizing:border-box}
+body,h1,h2,h3,p,blockquote{margin:0}
+body{color:#201f1c;background:#faf9f6;font:16px/1.5 Arial,sans-serif}
+button,input,select,textarea{font:inherit;color:inherit}
+button{border:none;background:none;cursor:pointer;padding:0}
+a{color:inherit;text-decoration:none}
+h1,h2,h3{font-weight:400;letter-spacing:-.045em;line-height:1.08}
+h1{font-size:clamp(40px,5.25vw,98px)}
+h2{font-size:clamp(32px,3.85vw,76px)}
+h3,blockquote{font-size:clamp(22px,2vw,38px)}
+img,svg{display:block}
+.wrap{width:90%;margin-inline:auto}
+.link{display:inline-block;font-weight:500;border-bottom:1px solid;padding-bottom:3px}
+.link:hover,nav a:hover,.footlinks a:hover{opacity:.68}
+.eyebrow{font-size:11px;letter-spacing:.15em;text-transform:uppercase}
+header{background:white;position:relative;z-index:3}
+.bar,.tools,nav,.footlinks,.searchRow,#results a{display:flex;align-items:center}
+.bar{height:76px;padding:0 4.5%;justify-content:space-between}
+.wordmark{font-size:26px;letter-spacing:.11em;font-weight:700;line-height:1}
+nav{position:absolute;left:50%;transform:translateX(-50%);gap:3vw;font-size:15px}
+nav [aria-current]{text-decoration:underline;text-underline-offset:6px}
+.tools{gap:12px}
+.bar svg{width:24px;height:24px}
+.tools>*{padding:8px}
+#menu{display:none}
+dialog{width:min(92%,580px);border:none;padding:24px}
+dialog::backdrop{background:#16120fc4}
+.searchRow{border-bottom:1px solid;gap:10px;margin-bottom:12px}
+.searchRow button{font-size:30px}
+.searchRow input{width:100%;min-width:0;border:none;padding:10px}
+#results a{gap:14px;padding:8px}
+#results a:hover{background:#eee9df}
+footer{background:#21211e;color:#faf9f6;padding:60px 0 35px}
+.footlinks{gap:32px;flex-wrap:wrap}
+.footlinks .wordmark{margin-right:auto}
+footer p{border-top:1px solid #ffffff45;margin-top:44px;padding-top:24px;color:#d0cdc6;font-size:13px}
+.scene{position:relative;color:white;isolation:isolate;overflow:hidden}
+.scene img,.scene:after{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
+.scene:after{content:"";z-index:-1;background:linear-gradient(90deg,#10090055,transparent 56%)}
+.scene>div{position:absolute;left:5%;bottom:12%}
+.scene p{margin-top:15px;font-size:clamp(15px,1.34vw,24px)}
+.scene .link,.pairing .link{margin-top:28px}
+.hero{height:clamp(49vw,calc(100svh - 76px),66vw)}
+.hero img{object-position:85% 34%}
+.second,.story{height:50vw}
+.second{margin-top:12px}
+.second:after{background:none}
+.second>div{left:60%;bottom:38%}
+.chapter,.notes{padding-block:clamp(52px,7vw,124px)}
+.grid,.tiles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:48px 1.6vw;margin-top:36px}
+.tiles img,.still,.pairing img{width:100%;aspect-ratio:1;object-fit:cover}
+.tiles img,.still{margin-bottom:16px}
+.tiles a{font-size:clamp(18px,1.5vw,32px);letter-spacing:-.035em}
+.tiles span{float:right}
+.tiles a:hover img{filter:brightness(1.08)}
+.pairing,.notes{display:grid;grid-template-columns:1fr 1fr;align-items:center}
+.pairing{background:#e9e4da}
+.pairing div{padding:8vw}
+.pairing h2{margin:22px 0}
+.pairing p{max-width:420px;line-height:1.65}
+.still{position:relative}
+.still img{position:absolute;inset:0;width:100%;transition:opacity .35s}
+.still img+img{opacity:0}
+@media(hover:hover){.card:hover img+img{opacity:1}}
+.card small,.trust small{font-size:14px;color:#615c54}
+.card h3{margin:6px 0 12px;font-size:clamp(19px,1.65vw,32px);letter-spacing:-.025em}
+.terms{display:flex;justify-content:space-between;flex-wrap:wrap;gap:4px}
+.trust{display:grid;grid-template-columns:repeat(4,1fr);text-align:center;background:#eeeae1;padding:46px 3%;gap:26px 0}
+.trust>div+div{border-left:1px solid #c7c1b6}
+.trust svg{width:30px;margin:0 auto 14px}
+.trust small{display:block;margin-top:5px}
+.notes{gap:8vw}
+.notes p,blockquote{margin:20px 0}
+blockquote{line-height:1.28;letter-spacing:-.02em}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+
+.desk-intro{position:relative;background:#d2e1ec;color:#101112}
+.desk-intro img{width:100%;height:auto}
+.desk-intro>div{position:absolute;left:6%;top:50%;transform:translateY(-50%)}
+.desk-intro h2{font-size:4.85vw;line-height:1.02;letter-spacing:-.055em}
+.desk-intro p{margin:1.6vw 0 2.1vw;font-size:clamp(14px,1.3vw,25px)}
+.desk-intro a{display:inline-block;color:#fff;background:#101010;border-radius:99px;padding:14px 34px;font-size:16px;font-weight:600}
+.desk-intro a:hover{background:#393939}

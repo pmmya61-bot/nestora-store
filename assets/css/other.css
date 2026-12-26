@@ -1,0 +1,450 @@
+.info-page,
+.info-page * {
+  box-sizing: border-box;
+}
+
+.info-page {
+  --info-paper: #faf9f6;
+  --info-warm: #f0ede7;
+  --info-line: #d7d0c6;
+  --info-ink: #11110f;
+  --info-muted: #625e58;
+  --info-wood: #8d6e58;
+  --info-wood-dark: #463329;
+  background: var(--info-paper);
+  color: var(--info-ink);
+  font: 16px/1.6 Arial, sans-serif;
+  min-height: 65vh;
+}
+
+.info-page h1,
+.info-page h2,
+.info-page h3,
+.info-page p {
+  margin: 0;
+}
+
+.info-page h1,
+.info-page h2,
+.info-page h3 {
+  font-weight: 400;
+  line-height: 1.06;
+  letter-spacing: -0.035em;
+}
+
+.info-page h1 {
+  font-size: clamp(3.1rem, 7.2vw, 7rem);
+}
+
+.info-page h2 {
+  font-size: clamp(2.15rem, 4.1vw, 4.25rem);
+}
+
+.info-page h3 {
+  font-size: 1.25rem;
+}
+
+.info-page p {
+  line-height: 1.68;
+}
+
+.info-page a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.info-page .wrap {
+  width: 90%;
+  max-width: 1440px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.info-page .link {
+  display: inline-block;
+  margin-top: 1.75rem;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.28em;
+}
+
+.info-page .eyebrow {
+  color: var(--info-muted);
+  font-size: 0.72rem;
+  letter-spacing: 0.16em;
+  line-height: 1.3;
+  text-transform: uppercase;
+  margin-bottom: 1.25rem;
+}
+
+.info-page img {
+  display: block;
+  width: 100%;
+}
+
+.info-page figure {
+  margin: 0;
+}
+
+.info-inquiry__grid {
+  display: grid;
+  grid-template-columns: minmax(0, 0.88fr) minmax(0, 1.12fr);
+  gap: clamp(2.5rem, 8vw, 9rem);
+  padding-top: clamp(4rem, 9vw, 9rem);
+  padding-bottom: clamp(4rem, 9vw, 9rem);
+}
+
+.info-inquiry__copy {
+  align-self: start;
+  padding-top: clamp(0rem, 3vw, 2.5rem);
+}
+
+.info-inquiry__lead {
+  max-width: 35rem;
+  margin-top: 2rem !important;
+}
+
+.info-inquiry__scene {
+  margin-top: clamp(3rem, 7vw, 7rem);
+  border-top: 1px solid var(--info-line);
+  padding-top: 1rem;
+}
+
+.info-inquiry__scene img {
+  aspect-ratio: 1.25 / 1;
+  object-fit: cover;
+}
+
+.info-page .notice {
+  border-top: 1px solid var(--info-line);
+  color: var(--info-muted);
+  font-size: 0.86rem;
+  line-height: 1.5;
+  margin-top: 1.25rem;
+  padding-top: 1rem;
+}
+
+.info-inquiry form {
+  align-self: start;
+  background: #fff;
+  border: 1px solid var(--info-line);
+  padding: clamp(1.5rem, 4vw, 4rem);
+}
+
+.info-inquiry label {
+  display: block;
+  font-size: 0.84rem;
+  letter-spacing: 0.02em;
+  margin-bottom: 1.6rem;
+}
+
+.info-inquiry input,
+.info-inquiry select,
+.info-inquiry textarea {
+  appearance: none;
+  background: transparent;
+  border: 0;
+  border-bottom: 1px solid var(--info-line);
+  border-radius: 0;
+  color: var(--info-ink);
+  display: block;
+  font: 16px/1.5 Arial, sans-serif;
+  margin-top: 0.45rem;
+  padding: 0.7rem 0;
+  width: 100%;
+}
+
+.info-inquiry textarea {
+  min-height: 8.5rem;
+  resize: vertical;
+}
+
+.info-inquiry input:focus,
+.info-inquiry select:focus,
+.info-inquiry textarea:focus {
+  border-bottom-color: var(--info-ink);
+  outline: 0;
+}
+
+.info-inquiry .btn,
+.info-contact__button {
+  align-items: center;
+  background: var(--info-ink);
+  border: 1px solid var(--info-ink);
+  border-radius: 0;
+  color: #fff;
+  cursor: pointer;
+  display: inline-flex;
+  font: 16px/1.4 Arial, sans-serif;
+  gap: 1.6rem;
+  justify-content: center;
+  padding: 0.9rem 1.2rem;
+}
+
+.info-inquiry .btn span,
+.info-contact__button span {
+  font-size: 1.3rem;
+  line-height: 1;
+}
+
+.info-inquiry .btn:hover,
+.info-inquiry .btn:focus-visible,
+.info-contact__button:hover,
+.info-contact__button:focus-visible {
+  background: transparent;
+  color: var(--info-ink);
+}
+
+.info-inquiry #feedback {
+  background: var(--info-warm);
+  border-top: 1px solid var(--info-line);
+  color: var(--info-ink);
+  margin-top: 1.5rem;
+  padding: 1rem 0 0;
+}
+
+.info-about__hero {
+  padding-top: clamp(4rem, 9vw, 9rem);
+  padding-bottom: clamp(2.5rem, 5vw, 5rem);
+}
+
+.info-about__hero-grid {
+  align-items: end;
+  display: grid;
+  gap: clamp(2rem, 7vw, 8rem);
+  grid-template-columns: minmax(0, 0.72fr) minmax(0, 1.28fr);
+}
+
+.info-about__hero-copy p {
+  font-size: clamp(1.05rem, 1.4vw, 1.35rem);
+  margin-top: 2rem;
+  max-width: 28rem;
+}
+
+.info-about__studio {
+  border-top: 1px solid var(--info-line);
+  padding-top: 1rem;
+}
+
+.info-about__studio img {
+  aspect-ratio: 2.1 / 1;
+  object-fit: cover;
+}
+
+.info-about__row {
+  align-items: center;
+  border-top: 1px solid var(--info-line);
+  display: grid;
+  gap: clamp(2.5rem, 8vw, 9rem);
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  min-height: 29rem;
+  padding-bottom: clamp(4rem, 8vw, 8rem);
+  padding-top: clamp(4rem, 8vw, 8rem);
+}
+
+.info-about__row--last {
+  border-bottom: 1px solid var(--info-line);
+}
+
+.info-about__row--reverse .info-about__media {
+  order: 1;
+}
+
+.info-about__row--reverse .info-about__copy {
+  order: 2;
+}
+
+.info-about__copy {
+  max-width: 38rem;
+}
+
+.info-about__copy p + p {
+  margin-top: 1.2rem;
+}
+
+.info-about__copy .note {
+  color: var(--info-muted);
+  font-size: 0.82rem;
+  margin-top: 2rem;
+}
+
+.info-about__media {
+  overflow: hidden;
+}
+
+.info-about__media img {
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+}
+
+.info-about__rule {
+  align-self: stretch;
+  border-left: 1px solid var(--info-line);
+  justify-self: center;
+  width: 1px;
+}
+
+.info-contact__hero {
+  padding-top: clamp(4rem, 9vw, 9rem);
+  padding-bottom: clamp(3rem, 7vw, 7rem);
+}
+
+.info-contact__hero-grid {
+  align-items: center;
+  display: grid;
+  gap: clamp(2.5rem, 9vw, 10rem);
+  grid-template-columns: minmax(0, 1fr) minmax(0, 0.82fr);
+}
+
+.info-contact__hero-copy p {
+  margin-top: 2rem;
+  max-width: 34rem;
+}
+
+.info-contact__still {
+  border-top: 1px solid var(--info-line);
+  padding-top: 1rem;
+}
+
+.info-contact__still img {
+  aspect-ratio: 1.12 / 1;
+  object-fit: cover;
+  object-position: 52% center;
+}
+
+.info-contact__panel {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 0.84fr);
+  margin-bottom: clamp(4rem, 9vw, 9rem);
+}
+
+.info-contact__wood {
+  background-color: var(--info-wood);
+  background-image: linear-gradient(112deg, rgba(255, 255, 255, 0.08), transparent 42%, rgba(70, 45, 30, 0.12));
+  color: #fff;
+  min-height: 28rem;
+  padding: clamp(2rem, 6vw, 6rem);
+}
+
+.info-contact__wood .eyebrow {
+  color: rgba(255, 255, 255, 0.72);
+}
+
+.info-contact__wood p {
+  margin-top: 1.75rem;
+  max-width: 31rem;
+}
+
+.info-contact__button {
+  background: #fff;
+  border-color: #fff;
+  color: var(--info-wood-dark);
+  margin-top: 2rem;
+}
+
+.info-contact__button:hover,
+.info-contact__button:focus-visible {
+  background: transparent;
+  color: #fff;
+}
+
+.info-contact__details {
+  background: var(--info-warm);
+  min-height: 28rem;
+  padding: clamp(2rem, 6vw, 6rem);
+}
+
+.info-contact__details h3:not(:first-child) {
+  margin-top: 2.5rem;
+}
+
+.info-contact__details p {
+  margin-top: 0.8rem;
+}
+
+.info-contact__details small {
+  color: var(--info-muted);
+  display: block;
+  font-size: 0.82rem;
+  line-height: 1.5;
+  margin-top: 2.5rem;
+}
+
+@media (max-width: 760px) {
+  .info-page h1 {
+    font-size: clamp(2.9rem, 15vw, 5rem);
+  }
+
+  .info-inquiry__grid,
+  .info-about__hero-grid,
+  .info-about__row,
+  .info-contact__hero-grid,
+  .info-contact__panel {
+    grid-template-columns: 1fr;
+  }
+
+  .info-inquiry__grid,
+  .info-about__hero,
+  .info-contact__hero {
+    padding-top: 3.5rem;
+    padding-bottom: 3.5rem;
+  }
+
+  .info-inquiry__scene {
+    margin-top: 3rem;
+  }
+
+  .info-about__studio img {
+    aspect-ratio: 1.25 / 1;
+  }
+
+  .info-about__row {
+    gap: 2.5rem;
+    min-height: 0;
+    padding-bottom: 4rem;
+    padding-top: 4rem;
+  }
+
+  .info-about__row--reverse .info-about__media,
+  .info-about__row--reverse .info-about__copy {
+    order: initial;
+  }
+
+  .info-about__rule {
+    display: none;
+  }
+
+  .info-about__media {
+    order: 2;
+  }
+
+  .info-about__copy {
+    order: 1;
+  }
+
+  .info-contact__still img {
+    aspect-ratio: 1 / 1;
+  }
+
+  .info-contact__wood,
+  .info-contact__details {
+    min-height: 0;
+    padding: 2.25rem;
+  }
+}
+
+@media (max-width: 420px) {
+  .info-page .wrap {
+    width: 88%;
+  }
+
+  .info-inquiry form {
+    padding: 1.25rem;
+  }
+
+  .info-contact__wood,
+  .info-contact__details {
+    padding: 1.5rem;
+  }
+}
+

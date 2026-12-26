@@ -1,0 +1,365 @@
+#detail {
+  padding: 1.25rem 0 5rem;
+}
+
+#detail .detail-hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1.08fr) minmax(0, 0.92fr);
+  gap: clamp(2rem, 5vw, 6rem);
+  align-items: start;
+  padding-top: clamp(2rem, 5vw, 5rem);
+}
+
+#detail .detail-gallery {
+  min-width: 0;
+}
+
+#detail .detail-gallery > #photo,
+#detail .detail-lifestyle-image img,
+#detail .thumbs img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+}
+
+#detail .detail-gallery > #photo,
+#detail .detail-lifestyle-image {
+  background: #ebe5db;
+}
+
+#detail .thumbs {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.7rem;
+  margin-top: 0.7rem;
+}
+
+#detail .thumbs button {
+  display: block;
+  padding: 0;
+  border: 1px solid transparent;
+  border-radius: 0;
+  background: transparent;
+  cursor: pointer;
+}
+
+#detail .thumbs button[aria-pressed='true'] {
+  border-color: #11100e;
+}
+
+#detail .detail-purchase {
+  display: grid;
+  gap: 1.05rem;
+  align-content: start;
+  padding-top: 0.2rem;
+}
+
+#detail .detail-purchase h1 {
+  max-width: 12ch;
+  font-size: clamp(2.2rem, 5vw, 5.25rem);
+  font-weight: 400;
+  letter-spacing: -0.045em;
+  line-height: 0.98;
+}
+
+#detail .detail-summary {
+  max-width: 35rem;
+  font-size: 1.15rem;
+}
+
+#detail .detail-price {
+  margin-top: 0.8rem;
+  font-size: 1.7rem;
+  letter-spacing: -0.03em;
+}
+
+#detail .detail-moq {
+  font-weight: 700;
+}
+
+#detail .detail-price-basis {
+  max-width: 34rem;
+  color: #625e57;
+  font-size: 0.88rem;
+}
+
+#detail .detail-feature-list {
+  display: grid;
+  gap: 0.35rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+#detail .detail-feature-list li {
+  border-top: 1px solid #cfc8bc;
+  padding-top: 0.35rem;
+}
+
+#detail .detail-cta,
+#detail .detail-compare-link {
+  display: inline-flex;
+  width: fit-content;
+  align-items: center;
+  gap: 0.65rem;
+  border: 1px solid #11100e;
+  border-radius: 0;
+  padding: 0.7rem 0.85rem;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.2em;
+}
+
+#detail .detail-cta:hover,
+#detail .detail-compare-link:hover,
+#detail .thumbs button:hover {
+  background: #ebe5db;
+}
+
+#detail .detail-rule {
+  margin: clamp(4rem, 9vw, 9rem) 0;
+  border: 0;
+  border-top: 1px solid #11100e;
+}
+
+#detail .detail-lifestyle {
+  display: grid;
+  grid-template-columns: minmax(0, 1.25fr) minmax(0, 0.75fr);
+  gap: clamp(2rem, 6vw, 8rem);
+  align-items: center;
+}
+
+#detail .detail-lifestyle-image {
+  width: 100%;
+}
+
+#detail .detail-lifestyle-copy {
+  display: grid;
+  gap: 1.1rem;
+  align-content: center;
+}
+
+#detail .detail-lifestyle-copy h2,
+#detail .detail-section-heading h2 {
+  max-width: 17ch;
+  font-size: clamp(1.8rem, 3.4vw, 3.5rem);
+  font-weight: 400;
+  letter-spacing: -0.04em;
+  line-height: 1.02;
+}
+
+#detail .detail-lifestyle-copy p {
+  max-width: 36rem;
+}
+
+#detail .detail-compare,
+#detail .detail-logistics,
+#detail .detail-specs {
+  margin-top: clamp(5rem, 11vw, 11rem);
+  border-top: 1px solid #11100e;
+  padding-top: 1.4rem;
+}
+
+#detail .detail-section-heading {
+  display: grid;
+  gap: 0.7rem;
+  margin-bottom: 2rem;
+}
+
+#detail .detail-compare-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1px;
+  border: 1px solid #11100e;
+  background: #11100e;
+}
+
+#detail .detail-compare-card {
+  display: grid;
+  gap: 0.85rem;
+  min-width: 0;
+  background: #f8f5ef;
+  padding: clamp(1rem, 2.5vw, 2.5rem);
+}
+
+#detail .detail-compare-card.is-current {
+  background: #f0ebe2;
+}
+
+#detail .detail-compare-card h3 {
+  font-size: clamp(1.1rem, 2vw, 1.65rem);
+  font-weight: 400;
+  line-height: 1.1;
+}
+
+#detail .detail-compare-card > p {
+  min-height: 3.1em;
+  color: #625e57;
+  font-size: 0.9rem;
+}
+
+#detail .detail-compare-price {
+  font-size: 1.25rem;
+}
+
+#detail .detail-compare-moq {
+  font-weight: 700;
+}
+
+#detail .detail-compare-specs {
+  margin-top: 0.35rem;
+  border-top: 1px solid #cfc8bc;
+}
+
+#detail .detail-compare-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr);
+  gap: 0.8rem;
+  border-bottom: 1px solid #cfc8bc;
+  padding: 0.55rem 0;
+  font-size: 0.84rem;
+}
+
+#detail .detail-compare-row strong {
+  font-weight: 400;
+  text-align: right;
+}
+
+#detail .detail-compare-link {
+  margin-top: auto;
+  border-width: 0 0 1px;
+  padding: 0.45rem 0;
+}
+
+#detail .detail-logistics-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1px;
+  border: 1px solid #11100e;
+  background: #11100e;
+}
+
+#detail .detail-logistics-grid > div {
+  min-width: 0;
+  background: #f8f5ef;
+  padding: clamp(1rem, 2.5vw, 2.5rem);
+}
+
+#detail .detail-logistics-grid p {
+  margin-top: 1.25rem;
+}
+
+#detail .detail-order-note {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2rem;
+  border-bottom: 1px solid #cfc8bc;
+  padding: 1.25rem 0;
+}
+
+#detail .detail-order-note p {
+  color: #625e57;
+}
+
+#detail .detail-specs-table {
+  width: 100%;
+  border-collapse: collapse;
+  table-layout: fixed;
+}
+
+#detail .detail-specs-table th,
+#detail .detail-specs-table td {
+  border-bottom: 1px solid #cfc8bc;
+  padding: 0.7rem 0;
+  text-align: left;
+  vertical-align: top;
+}
+
+#detail .detail-specs-table th {
+  width: 42%;
+  padding-right: 1rem;
+  font-weight: 400;
+}
+
+@media (max-width: 760px) {
+  #detail .detail-hero,
+  #detail .detail-lifestyle {
+    grid-template-columns: 1fr;
+  }
+
+  #detail .detail-purchase h1 {
+    max-width: 15ch;
+  }
+
+  #detail .detail-lifestyle-copy {
+    padding-bottom: 1rem;
+  }
+
+  #detail .detail-compare-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  #detail .detail-compare-card {
+    gap: 0.65rem;
+    padding: 0.8rem 0.6rem;
+  }
+
+  #detail .detail-compare-card > p,
+  #detail .detail-compare-row {
+    font-size: 0.75rem;
+  }
+
+  #detail .detail-compare-card > p {
+    min-height: 0;
+  }
+
+  #detail .detail-compare-row {
+    display: block;
+  }
+
+  #detail .detail-compare-row strong {
+    display: block;
+    margin-top: 0.15rem;
+    text-align: left;
+  }
+
+  #detail .detail-logistics-grid {
+    grid-template-columns: 1fr;
+  }
+
+  #detail .detail-order-note {
+    display: grid;
+    gap: 1rem;
+  }
+
+  #detail .detail-specs-table th,
+  #detail .detail-specs-table td {
+    display: block;
+    width: auto;
+  }
+
+  #detail .detail-specs-table th {
+    border-bottom: 0;
+    padding-bottom: 0.15rem;
+  }
+
+  #detail .detail-specs-table td {
+    padding-top: 0.15rem;
+  }
+}
+main.wrap{padding-block:32px 80px}
+#detail .compare-photo{width:100%;aspect-ratio:1;object-fit:cover}
+#detail .detail-compare-card{grid-row:span 11;grid-template-rows:subgrid;overflow-wrap:anywhere}
+#detail .detail-compare-specs{display:contents}
+#detail .detail-compare-row{align-self:stretch}
+#detail .detail-compare-row strong{min-width:0}
+#detail .detail-compare-grid{row-gap:0}
+@media(max-width:540px){
+ #detail .detail-compare-card{padding:10px}
+ #detail .detail-compare-card h3,#detail .detail-compare-price{font-size:16px}
+ #detail .detail-compare-link{font-size:14px}
+ #detail h1{overflow-wrap:anywhere}
+}
+
