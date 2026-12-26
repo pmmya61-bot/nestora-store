@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Request a Quote | NESTORA</title>
+<link rel="icon" href="assets/images/brand/nest.svg">
+<link rel="stylesheet" href="assets/css/style.css">
+<link rel="stylesheet" href="assets/css/responsive.css">
+<script defer src="assets/js/main.js"></script>
+<script defer src="assets/data/products.js"></script>
+<script defer src="assets/js/inquiry.js"></script>
+<link rel="stylesheet" href="assets/css/other.css"></head>
+<body>
+<header><div class="bar">
+<a href="index.html" class="wordmark">NESTORA</a>
+<button id="menu" aria-label="Menu" aria-controls="navigation" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M2 7h20M2 16h20"/></svg></button>
+<nav id="navigation"><a href="index.html">Home</a><a href="products.html">Products</a><a href="about.html">About</a><a href="contact.html">Contact</a></nav>
+<div class="tools"><button aria-label="Search products" id="searchOpen"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M17 10a7 7 0 1 1-14 0 7 7 0 1 1 14 0ZM15 15l6 6"/></svg></button>
+<a href="inquiry.html" aria-label="Request a Quote" title="Request a Quote"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M2 5h20v14H2z M2 5l10 8L22 5"/></svg></a></div>
+</div></header>
+<dialog id="searchBox" aria-label="Search products"><div class="searchRow"><input id="search" type="search" placeholder="Search by product or model" aria-label="Search by product or model"><button id="closeSearch" aria-label="Close search">×</button></div><div id="results"></div></dialog>
+<main class="info-page info-inquiry">
+  <section class="wrap info-inquiry__grid">
+    <div class="info-inquiry__copy">
+      <div class="eyebrow">Wholesale inquiry</div>
+      <h1>Request a Quote</h1>
+      <p class="info-inquiry__lead">Tell us which models you’re sourcing, how many units you need and where they’re going. For private label orders, include your packaging preferences and target delivery date.</p>
+      <figure class="info-inquiry__scene">
+        <img src="assets/images/products/tk-350/lifestyle.webp" alt="Chocolate brown travel kettle and cup on a hotel tray">
+      </figure>
+      <p class="notice">Portfolio demo only. Use sample details. This form does not send or save your information.</p>
+    </div>
+
+    <form autocomplete="off">
+      <label>Full name<input name="name" required pattern=".*\S.*" placeholder="Alex Morgan"></label>
+      <label>Email address<input type="email" name="email" required placeholder="alex@example.com"></label>
+      <label>Country / Region<input type="text" name="country" required pattern=".*\S.*" placeholder="United Kingdom"></label>
+      <label>Product of interest<select name="product"><option value="">General inquiry / Multiple models</option></select></label>
+      <label>Requirements<textarea rows="5" name="requirements" required placeholder="500 units, custom gift boxes, delivery to London in October"></textarea></label>
+      <button class="btn" type="submit">Submit Inquiry <span>→</span></button>
+      <p id="feedback" role="status" hidden></p>
+    </form>
+  </section>
+</main>
+
+<footer><div class="wrap"><div class="footlinks"><a class="wordmark" href="index.html">NESTORA</a><a href="products.html">Products</a><a href="about.html">About</a><a href="contact.html">Contact</a><a class="link" href="inquiry.html">Request a Quote ↗</a></div>
+<p>Portfolio demo · NESTORA is a fictional supplier. Products, prices and business details are illustrative.</p></div></footer>
+</body></html>
+
