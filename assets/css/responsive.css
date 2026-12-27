@@ -95,3 +95,11 @@ nav.open{display:flex;flex-direction:column;align-items:start;gap:20px}
  .story>div{position:static;padding:24px 5% 32px}
  .info-about__studio img{object-position:75% center}
 }
+
+@media(max-width:740px){
+ .film{grid-template-columns:1fr}
+ .film-media video{aspect-ratio:9/16;max-height:80svh}
+ .film-copy{padding:44px 5% 52px}
+ .film-copy h2{margin:14px 0 16px}
+ .film-cta{margin-top:28px}
+}
